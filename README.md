@@ -1,7 +1,9 @@
 ![Vice Rewind • Preview 5.2 • Take back the last 15 seconds](docs/vice-rewind.svg)
 
+<p align="center"><strong>Windows downloads</strong> · <a href="https://github.com/jon2281/Vice-Rewind-Source">Main project and source code</a> · <a href="https://github.com/jon2281/Vice-Rewind/releases">All releases</a></p>
+
 <p align="center">
-  Built on <a href="https://github.com/Wilnox23/Tenet-VI/tree/v0.8.7"><strong>Tenet-VI v0.8.7</strong></a> by <a href="https://github.com/Wilnox23"><strong>Wilnox23</strong></a> · <a href="https://github.com/jon2281/Vice-Rewind-Source">Source fork and history</a><br>
+  Built on <a href="https://github.com/Wilnox23/Tenet-VI/tree/v0.8.7"><strong>Tenet-VI v0.8.7</strong></a> by <a href="https://github.com/Wilnox23"><strong>Wilnox23</strong></a><br>
   <sub>ViceHook · GTA VI NativeDB · Kerosene · VISE · <a href="CREDITS.md">All credits and licenses</a></sub>
 </p>
 
@@ -20,6 +22,8 @@
 
 Tested with **Vodka Continued 1.1.2** and VISE on Windows x64. You need a working, compatible setup with the [ViceHook](https://github.com/0x000NULL/vicehook/releases) APIs. Upstream targets game build 1.0.2.1 and ViceHook 0.31.0 or newer. The game and loader are separate.
 
+**Using the radio add-on?** The 5.2 package uses VISE 1.1.0 for separate pause menu entries. Support for the VISE 1.2.0 layout is in testing.
+
 Back up your saves, close the game and launcher, then extract the ZIP. Use a separate profile for this preview.
 
 | What you want | What to copy |
@@ -31,7 +35,7 @@ Enable the plug-ins in your active profile. **For your first drive**, let the ga
 
 ## Music and DJ Nina
 
-Already use [Vice Air Radio R5.4](https://github.com/jon2281/Vice-Air-Radio)? The optional add-on connects rewind to the radio. It also supplies **Pause → Rewind Settings**, the playable mission switch and a signal that clears rewind history during detected protected scenes. Without it, stick to free roam.
+Already use [Vice Air Radio R5.4](https://github.com/jon2281/GTA-6-Custom-Radio-Station)? The optional add-on connects rewind to the radio. It also supplies **Pause → Rewind Settings**, the playable mission switch and a signal that clears rewind history during detected protected scenes. Without it, stick to free roam.
 
 - **Same song.** With Vice Air playing through game audio, the add-on asks a supported player to return to the earlier point in that song. If the song changes during rewind, the new one keeps playing. Give the music a full second to return before rewinding again.
 - **Nina’s reactions.** Install DJ Nina through Vice Air R5.4 Setup first. Copy the three folders in **Optional DJ Nina** into `plugins/gta6-custom-radio/dj-r4`. Back up matching folders first. The pack adds 68 recordings, including 12 rewind reactions. With Nina enabled, a line can play after a confirmed jump when there’s room for a break. No AI generator needs to run.
@@ -49,6 +53,6 @@ Three Spotify rewinds reached their requested positions in our latest drive. A r
 
 ---
 
-**More by jon2281** · [Vice Air Radio](https://github.com/jon2281/Vice-Air-Radio) for music and the phone player · [Vodka Presence](https://github.com/jon2281/Vodka-Presence) for spoiler-free Discord activity
+**More by jon2281** · [Vice Air Radio](https://github.com/jon2281/GTA-6-Custom-Radio-Station) for music and the phone player · [Vodka Presence](https://github.com/jon2281/Vodka-Presence) for spoiler-free Discord activity
 
 [Experimental source and open tests](https://github.com/jon2281/Vice-Rewind-Source/tree/preview/rewind-5.3.7) · [Credits and licenses](CREDITS.md)
