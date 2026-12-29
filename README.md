@@ -1,5 +1,10 @@
 ![Vice Rewind • Preview 5.2 • Take back the last 15 seconds](docs/vice-rewind.svg)
 
+<p align="center">
+  Built on <a href="https://github.com/Wilnox23/Tenet-VI/tree/v0.8.7"><strong>Tenet-VI v0.8.7</strong></a> by <a href="https://github.com/Wilnox23"><strong>Wilnox23</strong></a> · <a href="https://github.com/jon2281/Vice-Rewind-Source">Source fork and history</a><br>
+  <sub>ViceHook · GTA VI NativeDB · Kerosene · VISE · <a href="CREDITS.md">All credits and licenses</a></sub>
+</p>
+
 <p align="center">Missed a turn? Rewind the drive and the game audio, then let go and try it again.</p>
 <p align="center">
   <a href="https://github.com/jon2281/Vice-Rewind/releases/download/v5.2-preview/Vice-Rewind-5.2-Preview-Windows-x64.zip"><strong>Download Vice Rewind 5.2 Preview · Windows x64</strong></a>
@@ -7,7 +12,7 @@
 </p>
 <p align="center"><a href="#install">Install</a> · <a href="#music-and-dj-nina">Music and DJ Nina</a> · <a href="https://github.com/jon2281/Vice-Rewind/releases/tag/v5.2-preview">Release notes and checksum</a></p>
 
-**Offline Story Mode only.** Vice Rewind is a modified version of [Wilnox23’s Tenet-VI v0.8.7](https://github.com/Wilnox23/Tenet-VI/tree/v0.8.7). Use one rewind plug-in at a time.
+**Offline Story Mode only.** Use one rewind plug-in at a time. Vice Rewind replaces Tenet-VI in this profile.
 
 ![Hold LB and RB together or hold Page Down. Wait at the oldest point. Release to resume.](docs/controls.svg)
 
@@ -45,3 +50,5 @@ Three Spotify rewinds reached their requested positions in our latest drive. A r
 ---
 
 **More by jon2281** · [Vice Air Radio](https://github.com/jon2281/Vice-Air-Radio) for music and the phone player · [Vodka Presence](https://github.com/jon2281/Vodka-Presence) for spoiler-free Discord activity
+
+[Experimental source and open tests](https://github.com/jon2281/Vice-Rewind-Source/tree/preview/rewind-5.3.7) · [Credits and licenses](CREDITS.md)
