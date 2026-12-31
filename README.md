@@ -16,9 +16,11 @@
 
 **Offline Story Mode only.** Use one rewind plug-in at a time. Vice Rewind replaces Tenet-VI in this profile.
 
+[**Try 5.3 Preview**](https://github.com/jon2281/Vice-Rewind/releases/tag/v5.3-preview) · Native PS5 input, backtick on keyboard and updated music recovery. [Setup and known issues](https://github.com/jon2281/Vice-Rewind-Source/blob/main/NEXT.md)
+
 ## Install
 
-[Set up 5.2 Preview](https://github.com/jon2281/Vice-Rewind-Source#install) · [What we’re testing](https://github.com/jon2281/Vice-Rewind-Source/blob/main/NEXT.md) · [Credits and licenses](CREDITS.md) · [GPL v3](LICENSE)
+[Set up 5.2 Preview](https://github.com/jon2281/Vice-Rewind-Source#install) · [5.3 Preview guide](https://github.com/jon2281/Vice-Rewind-Source/blob/main/NEXT.md) · [Credits and licenses](CREDITS.md) · [GPL v3](LICENSE)
 
 Back up your saves and [follow the install guide](https://github.com/jon2281/Vice-Rewind-Source#install) before you play. Hold **LB + RB** or **Page Down** to rewind with 5.2 Preview. The [next controls](https://github.com/jon2281/Vice-Rewind-Source/blob/main/NEXT.md) include a native PS5 pair.
 

@@ -3,6 +3,7 @@ import json
 import os
 from pathlib import Path
 import re
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 repo = os.environ["GITHUB_REPOSITORY"]
@@ -45,3 +46,11 @@ def badge(filename, item, match, color):
 
 Path("counts").mkdir(exist_ok=True)
 badge("windows.svg", release("tags/v5.2-preview"), r"Vice-Rewind-5\.2-Preview-Windows-x64\.zip", "#ffe378")
+
+# Keep the earlier Windows ZIP total separate from this optional prerelease.
+try:
+    badge("preview.svg", release("tags/v5.3-preview"), r"Vice-Rewind-5\.3-Preview-Windows-x64\.zip", "#ffe378")
+except HTTPError as exc:
+    if exc.code != 404:
+        raise
+    print("Preview release is unavailable. Keeping the Windows ZIP totals.")
