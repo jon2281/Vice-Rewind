@@ -14,6 +14,8 @@ Based on [Tenet-VI by Wilnox23](https://github.com/Wilnox23/Tenet-VI/tree/v0.8.7
 
 Close the game and launcher. Move the old Rewind or Tenet-VI plug-in to a backup outside active folders. Copy only `plugins\Rewind.asi` to the launcher's `plugins` folder. Keep your settings. Use ViceHook 0.31.0 or newer.
 
+**Low health** · 5.3 always waits for your input. [Faster hold](OPTIONS.md) shortens the controller hold during a warning. Automatic rewind is still in private testing.
+
 ![Rewind controls for DualSense, Xbox and keyboard](docs/controls-53.svg)
 
 Hold **L1 + R1**, **LB + RB** or the **backtick (&#96;)** key. Release to resume. [Vice Air Radio R5.5](https://github.com/jon2281/Vice-Air-Radio/releases/tag/r5.5) adds music sync. Traffic and scripted events may stay changed. Save normally.
