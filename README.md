@@ -1,31 +1,48 @@
-![Vice Rewind • Preview 5.2 • Take back the last 15 seconds](docs/vice-rewind.svg)
+![Vice Rewind](docs/vice-rewind.svg)
 
-<p align="center"><strong>Windows downloads</strong> · <a href="https://github.com/jon2281/Vice-Rewind-Source">Main project and source code</a> · <a href="https://github.com/jon2281/Vice-Rewind/releases">All releases</a></p>
+Based on [Tenet-VI by Wilnox23](https://github.com/Wilnox23/Tenet-VI). [Credits and licenses](CREDITS.md) · [Build from source](BUILD.md) · [Faster low-health hold](OPTIONS.md)
 
-<p align="center">
-  Built on <a href="https://github.com/Wilnox23/Tenet-VI/tree/v0.8.7"><strong>Tenet-VI v0.8.7</strong></a> by <a href="https://github.com/Wilnox23"><strong>Wilnox23</strong></a><br>
-  <sub>ViceHook · GTA VI NativeDB · Kerosene · VISE · <a href="CREDITS.md">All credits and licenses</a></sub>
-</p>
+# Vice Rewind 5.3 Preview
 
-<p align="center">Missed a turn? Rewind the drive and the game audio, then let go and try it again.</p>
-<p align="center">
-  <a href="https://github.com/jon2281/Vice-Rewind/releases/download/v5.2-preview/Vice-Rewind-5.2-Preview-Windows-x64.zip"><strong>Download Vice Rewind 5.2 Preview · Windows x64</strong></a>
-  &nbsp; <img align="absmiddle" alt="Windows ZIP downloads" src="https://raw.githubusercontent.com/jon2281/Vice-Rewind/download-counts/windows.svg">
-</p>
-<p align="center"><a href="https://github.com/jon2281/Vice-Rewind-Source#install">Install</a> · <a href="https://github.com/jon2281/Vice-Rewind-Source#music-and-dj-nina">Music and DJ Nina</a> · <a href="https://github.com/jon2281/Vice-Rewind/releases/tag/v5.2-preview">Release notes and checksum</a></p>
+[**Download Windows x64 ZIP**](https://github.com/jon2281/Vice-Rewind/releases/download/v5.3-preview/Vice-Rewind-5.3-Preview-Windows-x64.zip) · [SHA-256](https://github.com/jon2281/Vice-Rewind/releases/download/v5.3-preview/Vice-Rewind-5.3-Preview-SHA256SUMS.txt) · [Release page](https://github.com/jon2281/Vice-Rewind/releases/tag/v5.3-preview) · [Earlier 5.2 Preview](https://github.com/jon2281/Vice-Rewind/releases/tag/v5.2-preview)
 
-**Offline Story Mode only.** Use one rewind plug-in at a time. Vice Rewind replaces Tenet-VI in this profile.
+**Rewind up to 15 seconds of offline Story Mode.** This update adds native DualSense controls, changes the keyboard shortcut and improves the handoff to your music. Built on [Tenet-VI by Wilnox23](https://github.com/Wilnox23/Tenet-VI).
 
-## Install
+## Start here
 
-[Set up 5.2 Preview](https://github.com/jon2281/Vice-Rewind-Source#install) · [What we’re testing](https://github.com/jon2281/Vice-Rewind-Source/blob/main/NEXT.md) · [Credits and licenses](CREDITS.md) · [GPL v3](LICENSE)
+Back up your saves, close the game and use a separate profile. Move any old Rewind or Tenet-VI plug-in outside the active folders. Use a compatible runner with ViceHook 0.31.0 or newer. Copy **plugins/Rewind.asi** into your launcher’s **plugins** folder. Enable it in the profile if needed. Use one rewind plug-in at a time.
 
-Back up your saves and [follow the install guide](https://github.com/jon2281/Vice-Rewind-Source#install) before you play. Hold **LB + RB** or **Page Down** to rewind with 5.2 Preview. The [next controls](https://github.com/jon2281/Vice-Rewind-Source/blob/main/NEXT.md) include a native PS5 pair.
+| Device | Hold to rewind |
+| --- | --- |
+| PlayStation 5 DualSense | L1 + R1 together |
+| Xbox | LB + RB |
+| Keyboard | Backtick (&#96;) |
 
-## Music and DJ Nina
+Drive for 25 seconds, then hold and release. At **Start of rewind**, release when you’re ready. Press both shoulders together to rewind. L1 alone still opens the item wheel.
 
-[Add music sync and 68 more recordings](https://github.com/jon2281/Vice-Rewind-Source#music-and-dj-nina) with the optional R5.4 add-on in this ZIP. Keep an existing radio backup.
+<picture>
+  <source media="(max-width: 680px)" srcset="docs/rewind-drive-mobile.svg">
+  <img src="docs/rewind-drive.svg" alt="Three steps to your first drive with Vice Rewind 5.3 Preview">
+</picture>
 
-## What to expect
+## What we tested
 
-[Read the limits before your first rewind](https://github.com/jon2281/Vice-Rewind-Source#what-to-expect). Free roam is the best place to start.
+On the development build, one full 15-second rewind and three short holds worked on native DualSense. The player confirmed the item wheel stayed closed and L1 alone still worked. YouTube Music confirmed all four seeks on the same tracks. The packaged plug-in passed 24 offline tests. We checked placement and rollback after extraction on three sample profiles.
+
+## What we’re fixing
+
+Traffic can still stop, disappear or jump, especially on long holds. We’re checking when vehicles unload and whether drivers keep moving after release. Dialogue, completed deaths, story events and criminal history cannot reliably be reversed.
+
+## What we’ll test next
+
+Compare the same busy road at low and high speed, check the first seconds after release, and repeat with Xbox, keyboard and native DualSense. We’ll also check track changes and short music history.
+
+**Optional radio** · Use [Vice Air Radio R5.5 Preview](https://github.com/jon2281/Vice-Air-Radio/releases/tag/r5.5-preview) for Rewind Settings, supported music sync and Nina’s reactions. This ZIP contains one Rewind plug-in. Skip the older 5.2 radio add-on when using R5.5.
+
+[Picture guide and roadmap](https://github.com/jon2281/Vice-Rewind-Source/blob/main/NEXT.md) · [Credits and licenses](https://github.com/jon2281/Vice-Rewind-Source/blob/preview/rewind-5.3/CREDITS.md) · [Original project](https://github.com/Wilnox23/Tenet-VI)
+
+**Preview build** · Tested in offline Story Mode on Vodka Continued 1.1.4 in Legacy mode with VISE 1.2.1. Back up your profile. The game, launcher and loader are separate. The final package still needs a clean-PC test. GitHub’s automatic source archives are for developers.
+
+The optional radio code is maintained in the [matching R5.5 source](https://github.com/jon2281/GTA-6-Custom-Radio-Station/tree/preview/vice-air-r5.5). The Windows package includes the same Rewind source under `Source/Vice-Rewind`.
+
+[Back to the main project](https://github.com/jon2281/Vice-Rewind-Source) · [License](LICENSE)
