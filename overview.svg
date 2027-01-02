@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="166" height="23" role="img" aria-label="GitHub Windows ZIPs, 136 across all versions including previews, 5 on the latest stable release">
-  <title>GitHub Windows ZIPs, 136 across all versions including previews, 5 on the latest stable release</title>
-  <rect width="166" height="23" fill="#20293d" rx="5"/>
-  <path d="M102 0H161q5 0 5 5v13q0 5-5 5H102Z" fill="#ffe378"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="23" role="img" aria-label="GitHub Windows ZIPs, 159 across all versions including previews, 24 on the latest stable release">
+  <title>GitHub Windows ZIPs, 159 across all versions including previews, 24 on the latest stable release</title>
+  <rect width="174" height="23" fill="#20293d" rx="5"/>
+  <path d="M102 0H169q5 0 5 5v13q0 5-5 5H102Z" fill="#ffe378"/>
   <path d="M13 5v8m-3-3 3 3 3-3m-8 4v2h10v-2" fill="none" stroke="#ffe378" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
   <g font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" text-anchor="middle">
-    <text x="61.5" y="15.5" fill="#f5f7fc">136 total</text>
-    <text x="134" y="15.5" fill="#11182a" font-weight="700">5 latest</text>
+    <text x="61.5" y="15.5" fill="#f5f7fc">159 total</text>
+    <text x="138" y="15.5" fill="#11182a" font-weight="700">24 latest</text>
   </g>
 </svg>
